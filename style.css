@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #fcd1a1);
+  color: #333;
+}
+
+.main-header {
+    position: fixed;    /* Fixes the header at the top */
+    top: 0;             /* Align to the very top */
+    left: 0;
+    width: 100%;        /* Full width across the page */
+    background-color: rgba(255, 255, 255, 0.95); /* Slightly opaque white */
+    padding: 20px 40px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    z-index: 1000;      /* Make sure it stays on top of everything */
+  }
+  
+
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+  border-bottom: 3px solid #ff6f61;
+  padding-bottom: 4px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links a,
+.dropbtn {
+  font-size: 16px;
+  color: black;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  padding: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  border-radius: 4px;
+  min-width: 150px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #fbc2eb;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+main {
+  padding-top: 100px; /* Adjust this value to at least the height of your header */
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 40px;
+}
+
+h1, h2 {
+  color: black;
+  border-bottom: 2px solid #fcd1a1;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+section#projects ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+section#projects ul li {
+  margin-bottom: 10px;
+}
